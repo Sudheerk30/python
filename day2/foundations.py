@@ -42,6 +42,9 @@ print(d)
 #print(d)
 '''
 
+a,b = 10,15
+print(a,b)
+
 #Identifiers --> Names given to variables,functions,classes,modules..
 #They also follows the rules of variables..
 
